@@ -1,0 +1,171 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas JavaScript</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+            padding:30px;
+        }
+
+        h1{
+            text-align:center;
+            color:#0d6efd;
+            margin-bottom:30px;
+            font-size:38px;
+        }
+
+        .contenedor{
+            max-width:900px;
+            margin:auto;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:12px;
+            box-shadow:0px 5px 12px rgba(0,0,0,.15);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.02);
+        }
+
+        h2{
+            color:#444;
+            margin-bottom:15px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+            transition:.3s;
+        }
+
+        button:hover{
+            background:#084298;
+        }
+
+        p{
+            margin-top:10px;
+            font-weight:bold;
+            color:#198754;
+        }
+
+        hr{
+            border:none;
+            height:1px;
+            background:#ddd;
+            margin:20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Prácticas de JavaScript</h1>
+
+<div class="card">
+    <h2>1. Serie de Fibonacci</h2>
+    <button onclick="ejercicio1()">Mostrar Fibonacci</button>
+</div>
+
+<script src="ejercicio1.js"></script>
+
+<div class="card">
+    <h2>2. Número Primo</h2>
+
+    <form id="formPrimo">
+        <input
+            type="number"
+            id="numeroPrimo"
+            placeholder="Ingresa un número"
+            required
+            min="1">
+
+        <button type="submit">Verificar</button>
+    </form>
+
+    <p id="resultadoPrimo"></p>
+</div>
+
+<script src="ejercicio2.js"></script>
+
+<div class="card">
+    <h2>3. Suma de Pares e Impares</h2>
+    <button onclick="ejercicio3()">Ejecutar</button>
+</div>
+
+<script src="ejercicio3.js"></script>
+
+<div class="card">
+    <h2>4. Factorial</h2>
+    <button onclick="ejercicio4()">Calcular Factorial</button>
+</div>
+
+<script src="ejercicio4.js"></script>
+
+<div class="card">
+    <h2>5. Juego de Adivinanza</h2>
+    <button onclick="ejercicio5()">Jugar</button>
+</div>
+
+<script src="ejercicio5.js"></script>
+
+<div class="card">
+    <h2>6. Contador de Vocales</h2>
+
+    <input
+        type="text"
+        id="fraseVocales"
+        placeholder="Ingresa una frase">
+
+    <button onclick="ejercicio6()">Contar Vocales</button>
+
+    <p id="resultadoVocales"></p>
+</div>
+
+<script src="ejercicio6.js"></script>
+
+<div class="card">
+    <h2>7. Serie Alternante</h2>
+    <button onclick="ejercicio7()">Mostrar Serie</button>
+</div>
+
+<script src="ejercicio7.js"></script>
+
+</div>
+
+</body>
+</html>
+
